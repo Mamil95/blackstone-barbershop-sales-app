@@ -26,6 +26,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -201,6 +205,12 @@ body {
   flex-direction: column;
   gap: 6px;
   background: var(--bg-surface);
+}
+
+@media (min-width: 821px) {
+  .mobile-nav {
+    display: none !important;
+  }
 }
 
 /* Main Content */
